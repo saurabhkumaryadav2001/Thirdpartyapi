@@ -1,0 +1,14 @@
+## .NET
+[Bb]in/
+[Oo]bj/
+.vs/
+*.user
+*.suo
+*.cache
+TestResults/
+artifacts/
+publish/
+
+## IDE
+.idea/
+.vscode/
